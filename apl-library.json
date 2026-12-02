@@ -1,0 +1,18 @@
+{
+  "name": "django_filter",
+  "version": "1.0.0",
+  "title": "مكتبة django_filter للغة APL",
+  "description": "تصفية جانغو. كلمات عربية للغة APL تلف حزمة django_filters.",
+  "entry": "django_filter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-filter"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_filter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_filter"
+}
