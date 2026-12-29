@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة django_filter للغة APL
 
 تصفية جانغو. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_filters`.
